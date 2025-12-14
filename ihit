@@ -1,0 +1,13 @@
+class Movie:
+    def __init__(self, title, year, rating):
+        self.title = title
+        self.year = year
+        self.rating = rating
+
+    def show_info(self):
+        print("Назва:", self.title)
+        print("Рік:", self.year)
+        print("Рейтинг:", self.rating)
+
+movie1 = Movie("Inception", 2010, 8.8)
+movie1.show_info()
